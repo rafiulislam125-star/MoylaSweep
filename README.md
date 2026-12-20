@@ -7,7 +7,7 @@ MoylaSweep is a free premium PC cleaner for Windows 10/11 — a beautiful glassm
 Created by **Md Rafiul Islam** (Bangladesh).
 
 ## Download
-Get the latest version from the **Releases** page: download MoylaSweep-v1.1.0.zip, extract it, and double-click MoylaSweep.exe. No installation needed.
+Get the latest version from the **Releases** page: download MoylaSweep-v1.2.0.zip, extract it, and double-click MoylaSweep.exe. No installation needed.
 Windows SmartScreen may warn because the app is new and not code-signed yet. Click More info, then Run anyway. For deep cleanup, right-click the exe and choose Run as administrator.
 
 ## Features
