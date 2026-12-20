@@ -4,7 +4,7 @@
 
 MoylaSweep is a free premium PC cleaner for Windows 10/11 — a beautiful glassmorphism app that safely removes junk files, browser cache and system clutter, with a full preview before anything is deleted.
 
-Created by **Md Rafiul Islam** (Bangladesh).
+Created by **[Md Rafiul Islam](https://www.rafiulislambd.dpdns.org)** (Bangladesh).
 
 ## Download
 Get the latest version from the **Releases** page: download MoylaSweep-v1.2.0.zip, extract it, and double-click MoylaSweep.exe. No installation needed.
@@ -28,4 +28,4 @@ Windows SmartScreen may warn because the app is new and not code-signed yet. Cli
 - Browser passwords, bookmarks and history stay safe — only cache is cleaned
 - No registry cleaning, no fake malware claims, Windows Defender/Update never disabled
 
-Made with love in Bangladesh by Md Rafiul Islam. Feedback welcome in Issues.
+Made with love in Bangladesh by [Md Rafiul Islam](https://www.rafiulislambd.dpdns.org). Feedback welcome in Issues.
